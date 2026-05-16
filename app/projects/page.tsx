@@ -26,7 +26,7 @@ const projects: Project[] = [
   {
     id: 3,
     title: "Task Management Scheduler",
-    description: "Engineered a centralized task scheduler orchestrating workflows between computer vision and machine learning systems in an AI-powered recycling sorting solution.",
+    description: "Engineered a centralized task scheduler orchestrating workflows between computer vision and robotic systems in an AI-powered recycling sorting solution.",
     tags: ["Python", "Next.js", "TypeScript", "Web Development", "LLM Tools", "AI", "Problem Solving"],
   },
   {
@@ -53,10 +53,10 @@ export default function ProjectsPage() {
         <div className="mb-8">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-muted">Projects</p>
           <h1 className="mt-3 text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-            Selected work
+            Projects:
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-8 text-muted">
-            Filter through a few highlighted projects to see how I apply JavaScript, CSS, and Python to solve real problems and build polished experiences.
+            Browse through to see how I applied my approach to a specific project to solve real problems and build polished experiences.
           </p>
         </div>
 
