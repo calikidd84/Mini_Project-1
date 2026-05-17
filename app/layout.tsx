@@ -37,6 +37,9 @@ export default function RootLayout({
                 <a href="/projects" className="transition hover:text-primary">
                   Projects
                 </a>
+                <a href="/contact" className="transition hover:text-primary">
+                  Contact
+                </a>
               </div>
             </div>
             <ThemeToggle />

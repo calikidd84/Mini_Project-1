@@ -9,7 +9,7 @@
   --muted: #9fbfb0;
   --border: rgba(34, 197, 94, 0.18);
   --primary: #00E676; /* emerald accent */
-  --button-text: #00110a;
+  --button-text: white;
   --shadow: 0 35px 120px rgba(0, 118, 64, 0.24);
   --avatar-bg: rgba(4, 10, 7, 0.70);
   --avatar-border: rgba(0, 230, 118, 0.32);
@@ -212,4 +212,9 @@ button:focus-visible {
 
 @keyframes spin {
   to { transform: rotate(360deg); }
+}
+
+.email-response {
+ color: var(--foreground);
+ font-weight: bold;
 }
