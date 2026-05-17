@@ -8,7 +8,7 @@ The About Me page includes a more detailed introduction to my experience, streng
 
 ## Projects
 
-The Projects page highlights a selection of work that spans backend systems, cloud-native services, automation, and experimental AI/robotics efforts. It includes examples such as a robotic arm scheduler and API controller for an industrial recycling system, internal tools and microservices built for large-scale media platforms, experimental MCP-based knowledge tools, and earlier full-stack applications like the Weapon Impact Scoring System.
+The Projects page highlights a selection of work that spans backend systems, cloud-native services, automation, and experimental AI/robotics efforts. It includes examples such as a robotic arm scheduler and API controller for an industrial recycling system, internal tools and microservices built for large-scale media platforms, experimental MCP-based knowledge tools, and earlier full-stack applications like the Weapon Impact Scoring System. [-->](/projects)
 
 ## Purpose
 
